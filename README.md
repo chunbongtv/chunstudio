@@ -4,7 +4,7 @@ SOOP 스트리머를 위한 방송 프로그램이에요. 신청곡 플레이어
 
 ## 받기
 
-### [춘봉 스튜디오 1.3.6 설치 파일 받기](https://github.com/chunbongtv/chunstudio/releases/download/v1.3.6/ChunbongStudio_Setup_1.3.6.exe)
+### [춘봉 스튜디오 1.3.7 설치 파일 받기](https://github.com/chunbongtv/chunstudio/releases/download/v1.3.7/ChunbongStudio_Setup_1.3.7.exe)
 
 무료 키가 있어야 켜져요. [춘봉 스튜디오 디스코드](https://discord.gg/U9vNuTG66B) 문의방에 SOOP 아이디를 남겨 주세요.
 
@@ -26,12 +26,17 @@ SOOP 스트리머를 위한 방송 프로그램이에요. 신청곡 플레이어
 
 춘봉플레이어, 방송도우미, 벽지도우미를 따로 쓰고 있었다면 먼저 끈 뒤 켜 주세요. 설정과 PRO 키는 이어서 써요.
 
-## 1.3.6 에서 바뀐 점
+## 1.3.7 에서 바뀐 점
+
+- 숲 로그인을 마치면 "로그인 서버에 연결하지 못했어요"가 나오던 PC에서 로그인이 되게 고쳤어요
+- 그래도 연결이 안 되면 왜 안 되는지 화면에 알려 줘요
+
+<details><summary>지난 업데이트</summary>
+
+**1.3.6 업데이트**
 
 - 숲에 부계정으로 로그인했을 때 본계정으로 바꾸는 [계정 바꾸기] 버튼이 생겼어요
 - 방송 중인 계정이 무료 키의 SOOP 아이디와 다르면 홈 화면에 크게 알려 줘요
-
-<details><summary>지난 업데이트</summary>
 
 **1.3.5 업데이트**
 
