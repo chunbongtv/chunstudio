@@ -4,7 +4,7 @@ SOOP 스트리머를 위한 방송 프로그램이에요. 신청곡 플레이어
 
 ## 받기
 
-### [춘봉 스튜디오 1.4.4 설치 파일 받기](https://github.com/chunbongtv/chunstudio/releases/download/v1.4.4/ChunbongStudio_Setup_1.4.4.exe)
+### [춘봉 스튜디오 1.4.5 설치 파일 받기](https://github.com/chunbongtv/chunstudio/releases/download/v1.4.5/ChunbongStudio_Setup_1.4.5.exe)
 
 무료 키가 있어야 켜져요. [춘봉 스튜디오 디스코드](https://discord.gg/U9vNuTG66B) 문의방에 SOOP 아이디를 남겨 주세요.
 
@@ -27,12 +27,17 @@ SOOP 스트리머를 위한 방송 프로그램이에요. 신청곡 플레이어
 
 춘봉플레이어, 방송도우미, 벽지도우미를 따로 쓰고 있었다면 먼저 끈 뒤 켜 주세요. 설정과 PRO 키는 이어서 써요.
 
-## 1.4.4 에서 바뀐 점
+## 1.4.5 에서 바뀐 점
+
+- 벽지도우미: 기둥을 위로 포개 붙였을 때 빈 자리가 많은데도 카드가 작아지던 것을 고쳤어요
+- 이제 기둥이 실제로 놓인 자리에 맞춰서, 화면에 들어가는 가장 큰 크기로 보여 줘요
+
+<details><summary>지난 업데이트</summary>
+
+**1.4.4 업데이트**
 
 - 벽지도우미: 시그니처 풍선 그림을 바꿔도 벽지에 예전 그림이 계속 나오던 것을 고쳤어요
 - 이미 벽지에 붙어 있는 카드도 업데이트하면 지금 그림으로 바뀌어요
-
-<details><summary>지난 업데이트</summary>
 
 **1.4.3 업데이트**
 
